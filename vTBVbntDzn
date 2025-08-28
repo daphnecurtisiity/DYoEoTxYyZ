@@ -1,0 +1,15 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+print("Random number:", random_number)
+
+for i in range(random_number):
+    if i % 2 == 0:
+        print(i, "is an even number")
+    else:
+        print(i, "is an odd number")
+```
